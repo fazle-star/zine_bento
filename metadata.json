@@ -1,0 +1,6 @@
+{
+  "name": "ZineBento",
+  "description": "Zine Collage Neo-Brutalist Bento Link-in-Bio Builder with scroll-triggered showcase, drag-and-drop grid editor, QR sharing, and click analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

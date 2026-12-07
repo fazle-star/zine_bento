@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'FontSpaceGraffiti';
+  src: url('/fonts/fontspace-graffiti.woff2') format('woff2'),
+       url('/fonts/fontspace-graffiti.ttf') format('truetype'),
+       url('/fonts/fontspace-graffiti.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+  .font-hand {
+    font-family: 'Caveat', cursive;
+  }
+  .font-graffiti {
+    font-family: 'FontSpaceGraffiti', 'Rubik Wet Paint', 'Caveat', cursive;
+    letter-spacing: 0.02em;
+  }
+  .ripped-tape {
+    clip-path: polygon(
+      2% 0%, 98% 2%, 100% 15%, 97% 30%, 100% 50%, 98% 72%, 100% 98%,
+      3% 100%, 0% 82%, 3% 60%, 0% 35%, 2% 12%
+    );
+  }
+  .bg-dot-grid {
+    background-image: radial-gradient(#a3a3a0 1.25px, transparent 1.25px);
+    background-size: 20px 20px;
+  }
+  .bg-dot-grid-dark {
+    background-image: radial-gradient(rgba(244, 244, 242, 0.22) 1.25px, transparent 1.25px);
+    background-size: 20px 20px;
+  }
+}
